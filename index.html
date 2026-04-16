@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>AI共创联盟 · 智慧顾问</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+      background: #F5F5F5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .header {
+      background: linear-gradient(135deg, #1A1A1A 0%, #333 50%, #E8630A 100%);
+      padding: 40px 24px 32px;
+      color: #fff;
+      text-align: center;
+    }
+    .header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: 2px;
+    }
+    .header p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.75);
+      margin-top: 8px;
+    }
+    .chat-container {
+      flex: 1;
+      position: relative;
+    }
+    .footer {
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>AI共创联盟</h1>
+    <p>智慧匹配 · 资源互通 · 共创共赢</p>
+  </div>
+  <div class="chat-container" id="chat-container"></div>
+  <div class="footer">智域光年 · 技术支持</div>
+
+  <script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.19/libs/cn/index.js"></script>
+  <script>
+    new CozeWebSDK.WebChatClient({
+      config: {
+        bot_id: '7629366632838119462',
+      },
+      componentProps: {
+        title: 'AI共创联盟 · 智慧顾问',
+      },
+      auth: {
+        type: 'token',
+        token: 'pat_55JC2yZ7HDupaUifnh3Hd85ob0oNYeeWjvy3dXtGL0GcICSc09VbR3xOnEfstEBl',
+        onRefreshToken: function () {
+          return 'pat_55JC2yZ7HDupaUifnh3Hd85ob0oNYeeWjvy3dXtGL0GcICSc09VbR3xOnEfstEBl'
+        }
+      }
+    });
+  </script>
+</body>
+</html>
